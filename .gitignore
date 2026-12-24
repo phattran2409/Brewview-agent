@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+*.sqlite
+.idea/
+.vscode/
+
+# eval reports (may contain replies built from Core data)
+evals/results/
